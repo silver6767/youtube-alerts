@@ -1,27 +1,27 @@
 {
  "channels": {
   "UCQwIjJuhi8wzXliDUsh7hzQ": {
-   "subs": 626,
+   "subs": 627,
    "video_views": {
-    "JlFZpeczMzU": {
-     "views": 22,
-     "ema": 0.59
-    },
     "MocvopzEXsI": {
      "views": 20,
-     "ema": 1.2
+     "ema": 0.84
     },
     "KnXMyp4bpyQ": {
-     "views": 28,
-     "ema": 4.01
+     "views": 29,
+     "ema": 3.11
     },
     "3j-1gyXFEm0": {
-     "views": 630,
-     "ema": 303.0
+     "views": 632,
+     "ema": 212.7
     },
     "BcSn0nT77QY": {
-     "views": 11,
-     "ema": 3.1
+     "views": 15,
+     "ema": 3.37
+    },
+    "gnr4k5eAebY": {
+     "views": 19,
+     "ema": 0
     }
    },
    "report_cards": {
@@ -33,10 +33,6 @@
      "pub": "2026-10-27T23:00:25Z",
      "done": false
     },
-    "JlFZpeczMzU": {
-     "pub": "2026-11-24T09:00:13Z",
-     "done": true
-    },
     "MocvopzEXsI": {
      "pub": "2026-11-25T03:00:08Z",
      "done": true
@@ -47,15 +43,18 @@
     },
     "3j-1gyXFEm0": {
      "pub": "2026-11-28T03:00:33Z",
-     "done": false
+     "done": true
     },
     "BcSn0nT77QY": {
      "pub": "2026-11-28T03:00:09Z",
+     "done": true
+    },
+    "gnr4k5eAebY": {
+     "pub": "2026-11-29T03:00:15Z",
      "done": false
     }
    },
    "known_videos": [
-    "Sw-L9GxzvmU",
     "UDfMNF5-HvY",
     "UdVyeZyIYpQ",
     "VjWd0MkBRzY",
@@ -79,6 +78,7 @@
     "eAQnkzzxKEg",
     "gI8IBBQ_lus",
     "g_nsxUdTh4o",
+    "gnr4k5eAebY",
     "i8ec-g3eOQw",
     "kBxhmisV3ik",
     "kth-7DE7lVY",
@@ -127,127 +127,125 @@
     "UgzBHmDKqbIMbjtofrR4AaABAg",
     "UgwsPRD08UYg6Aj8gJJ4AaABAg",
     "UgxNRH67THMqwTOl5Il4AaABAg",
-    "Ugy2DDiRCPw5hm0qTFN4AaABAg",
-    "Ugxb4cD4wwUfcuhagdZ4AaABAg",
-    "UgxQ_q2BPbj0Ea1tBkJ4AaABAg",
-    "UgzPKY4F7PXI7DsJ0LR4AaABAg",
-    "UgyPJBwCuTufALnvbex4AaABAg",
-    "UgwBHd4leDJIPFWZL894AaABAg",
-    "UgxE6fR0B1TF9shiXFV4AaABAg",
-    "UgzeznKaIt_Y9CwezM54AaABAg",
-    "UgwTsyosHT4K31Trnlp4AaABAg",
-    "UgznZq6YdNd8MpEmN9Z4AaABAg",
-    "UgxFNTB2Th5esWK7zwl4AaABAg",
-    "Ugyp2PpHoA-eBLhlG4l4AaABAg",
-    "UgyUEbVQX6cnbbrW_Oh4AaABAg",
-    "UgxAxMt9zmQUiWVNx3t4AaABAg",
-    "UgyhRVWO6EuDVKSmQd94AaABAg",
-    "UgxfA2R9iWPqJ1cnloF4AaABAg",
-    "UgxLSP8NABs10TacPKp4AaABAg",
-    "Ugx5w0Ne74OXeU260NZ4AaABAg",
-    "Ugx1wmV8Y7UJdQyo1KR4AaABAg",
-    "UgzjoftHMi2YPIWXBKl4AaABAg",
-    "UgxZudomSHWrpYOLd5V4AaABAg",
-    "UgxkSQ_HaF5jEkEPfPd4AaABAg",
-    "UgyUOn3vNVkNrMEcjHl4AaABAg",
-    "Ugxm-SAgNgznxmWk2Rt4AaABAg",
-    "UgzA1hAxwaplA_sthEt4AaABAg",
     "Ugyh8937VEB7rntufcl4AaABAg",
-    "Ugxn_cWUPk7rqJfpzIB4AaABAg",
-    "UgxSThiMPGcZNyIKFfF4AaABAg",
-    "UgyZbzH4wfL591krJuh4AaABAg",
-    "UgzzbZTkLZccQ4Fg3UR4AaABAg",
-    "UgxOJCvz7DKSrbqpIvN4AaABAg",
-    "Ugxb847c4rkUWFwQRnx4AaABAg",
-    "UgxxGjh2iOwRHXCCwaN4AaABAg",
-    "Ugw0uDKrgwyjMdoPyxR4AaABAg",
-    "UgyuTN2cL4KGfpUaRsJ4AaABAg",
-    "Ugxjn9leVXPunzOaped4AaABAg",
-    "Ugwkho-gz3SE6LG977p4AaABAg",
-    "UgxymXFIBwFyF7DnAg54AaABAg",
-    "UgxSHz7oA9i8xLgCRMB4AaABAg",
-    "Ugy4CFN2BMnQaTtYofJ4AaABAg",
-    "UgyXOdY_QazoB8CDOOB4AaABAg",
-    "UgzCWlOwWwWNfuZdO_h4AaABAg",
-    "UgzSoJJLzcstJIDZTWt4AaABAg",
-    "UgxtH3BZXIvvt1LIYah4AaABAg",
-    "Ugy6bUb3AWBaXng9gAR4AaABAg",
-    "Ugz0AAEcoUAQTJPFpOd4AaABAg",
-    "UgxbpnofkgiNeAu1i0Z4AaABAg",
-    "UgwCK6EQOVLBIFT1l4h4AaABAg",
-    "UgxRQZl_2Tnvy9gVRmh4AaABAg",
-    "Ugwpc_VMXnann5gT3LB4AaABAg",
-    "Ugwus3-xPDlrXRx5BHl4AaABAg",
-    "Ugz9ZYGiygJ5_DTSYg94AaABAg",
-    "Ugyn1dz1XAGqv7Fy6ex4AaABAg",
-    "UgzigsYXGFaXX4Fxa6l4AaABAg",
-    "Ugx0StzxWAyKHYmT9zJ4AaABAg",
-    "UgzBHmDKqbIMbjtofrR4AaABAg",
-    "UgzAk8mdsuAuxEnxFe94AaABAg",
-    "Ugy4HbiuVsFgb1927tV4AaABAg",
-    "UgxK3MGrpdqRX7oGyQp4AaABAg",
-    "UgzDqAic_yuoGubrlvh4AaABAg",
-    "UgxFo1sZ1OUauqTpGBJ4AaABAg",
-    "UgwUy23rZmMv47hdynF4AaABAg",
+    "Ugw0mAsgm0iCpE1qAT94AaABAg",
     "UgxZrfHDucQBNScYX5V4AaABAg",
-    "UgwsPRD08UYg6Aj8gJJ4AaABAg",
+    "UgyAT3EaT-VWuiJIkJF4AaABAg",
+    "UgxFNTB2Th5esWK7zwl4AaABAg",
+    "UgxSHz7oA9i8xLgCRMB4AaABAg",
+    "UgxYccmLOJWMKK1UdQR4AaABAg",
+    "Ugwkho-gz3SE6LG977p4AaABAg",
+    "UgwUy23rZmMv47hdynF4AaABAg",
+    "Ugw-qAIuJZ1Pr0N8LNt4AaABAg",
+    "UgzDqAic_yuoGubrlvh4AaABAg",
+    "Ugwpc_VMXnann5gT3LB4AaABAg",
+    "Ugzq8NzF22dRdDiIn7p4AaABAg",
+    "Ugz5tNh0hrWslaKU1_t4AaABAg",
+    "UgyZbzH4wfL591krJuh4AaABAg",
+    "UgxZudomSHWrpYOLd5V4AaABAg",
+    "UgxtH3BZXIvvt1LIYah4AaABAg",
+    "Ugy4HbiuVsFgb1927tV4AaABAg",
+    "Ugx1wmV8Y7UJdQyo1KR4AaABAg",
     "UgyLK172nu7bQvtkKDd4AaABAg",
-    "UgyFqgYK_v5G21Nfuel4AaABAg",
-    "UgxBTKQ4q2jWlWtrDqV4AaABAg",
-    "Ugx3B-OKyW8C5PjqXrx4AaABAg",
-    "Ugzg5EGzlkc-78bXl0J4AaABAg",
-    "UgwWxGPlZxaw9gjY89Z4AaABAg",
-    "UgyqxrRveqQsuNHkayp4AaABAg",
-    "Ugx2UPB4dp4l0ZGB80h4AaABAg",
-    "Ugyn3qQHoZaS1uPVBfh4AaABAg",
-    "UgzfSIuSXYF_Wv_8kEd4AaABAg",
-    "UgzLBCnMK4RJAgv7qBt4AaABAg",
+    "Ugxn_cWUPk7rqJfpzIB4AaABAg",
     "UgxkZdbeuz2MGPzwmiB4AaABAg",
+    "UgzigsYXGFaXX4Fxa6l4AaABAg",
+    "Ugy4CFN2BMnQaTtYofJ4AaABAg",
+    "Ugy6bUb3AWBaXng9gAR4AaABAg",
+    "Ugyn1dz1XAGqv7Fy6ex4AaABAg",
+    "Ugxb847c4rkUWFwQRnx4AaABAg",
+    "Ugzcj9JqHjOSrz69J054AaABAg",
+    "UgxfA2R9iWPqJ1cnloF4AaABAg",
+    "UgzSoJJLzcstJIDZTWt4AaABAg",
+    "Ugw764OJWumdB_ca--t4AaABAg",
+    "UgxLSP8NABs10TacPKp4AaABAg",
+    "UgzoeAaOCmUJL1d1EbN4AaABAg",
+    "UgxbpnofkgiNeAu1i0Z4AaABAg",
+    "UgwWxGPlZxaw9gjY89Z4AaABAg",
+    "UgxxGjh2iOwRHXCCwaN4AaABAg",
+    "UgxQ_q2BPbj0Ea1tBkJ4AaABAg",
+    "UgxBTKQ4q2jWlWtrDqV4AaABAg",
+    "UgyPJBwCuTufALnvbex4AaABAg",
+    "UgzCWlOwWwWNfuZdO_h4AaABAg",
+    "UgwtwlqdMOO8P2qG3bt4AaABAg",
+    "UgzBHmDKqbIMbjtofrR4AaABAg",
+    "Ugx3B-OKyW8C5PjqXrx4AaABAg",
+    "UgxE6fR0B1TF9shiXFV4AaABAg",
+    "UgyhRVWO6EuDVKSmQd94AaABAg",
+    "Ugxjn9leVXPunzOaped4AaABAg",
+    "UgzeznKaIt_Y9CwezM54AaABAg",
+    "UgzKvx4jTlulY2MzXst4AaABAg",
+    "UgwauMmSJFQQZgugDw94AaABAg",
+    "UgwTsyosHT4K31Trnlp4AaABAg",
+    "UgxkSQ_HaF5jEkEPfPd4AaABAg",
+    "UgwTo3bUFFvcvGhb1KF4AaABAg",
+    "UgyqxrRveqQsuNHkayp4AaABAg",
+    "UgxpOHtAocE_BcGKFVh4AaABAg",
+    "Ugwus3-xPDlrXRx5BHl4AaABAg",
+    "Ugz4-ylRB1xdd6gDbdB4AaABAg",
+    "UgxRQZl_2Tnvy9gVRmh4AaABAg",
+    "UgzA1hAxwaplA_sthEt4AaABAg",
+    "Ugy2DDiRCPw5hm0qTFN4AaABAg",
+    "Ugy53uBX720E9nQ6l954AaABAg",
+    "UgwNLIaPmQ_ay1-3Vn94AaABAg",
+    "UgxVH9Z09mAFVTEqMvR4AaABAg",
+    "UgxK3MGrpdqRX7oGyQp4AaABAg",
+    "UgyURMAdTNBuUc0HQE54AaABAg",
+    "Ugz0AAEcoUAQTJPFpOd4AaABAg",
+    "Ugy-LqFEKM_YkVu4ffl4AaABAg",
+    "UgyXOdY_QazoB8CDOOB4AaABAg",
+    "UgzAk8mdsuAuxEnxFe94AaABAg",
+    "UgyUEbVQX6cnbbrW_Oh4AaABAg",
+    "UgwrThfJEIPiQGYeVeJ4AaABAg",
+    "Ugyn3qQHoZaS1uPVBfh4AaABAg",
+    "UgxOFIRzmSSQGg_UckR4AaABAg",
+    "UgzDIKlB-hdzhnYhs-l4AaABAg",
+    "UgzPKY4F7PXI7DsJ0LR4AaABAg",
+    "Ugyru7LQ4vlhwqR2At14AaABAg",
+    "UgwQXrK-QB7EPXfO3I14AaABAg",
+    "UgwlL_3gJAwpS_xMEHh4AaABAg",
+    "UgyuTN2cL4KGfpUaRsJ4AaABAg",
+    "UgwhF0dQI7tFrjRRfMR4AaABAg",
+    "UgyFqgYK_v5G21Nfuel4AaABAg",
+    "UgxFo1sZ1OUauqTpGBJ4AaABAg",
+    "UgyiZPuoqLORD9oD_Rp4AaABAg",
+    "UgyBmgS2sogEBLjpSTh4AaABAg",
+    "Ugx2UPB4dp4l0ZGB80h4AaABAg",
+    "UgyoUPVnoh44hUCMhgB4AaABAg",
+    "Ugx0StzxWAyKHYmT9zJ4AaABAg",
+    "Ugzg5EGzlkc-78bXl0J4AaABAg",
+    "Ugxm-SAgNgznxmWk2Rt4AaABAg",
+    "UgxSThiMPGcZNyIKFfF4AaABAg",
     "UgzXBXGiJo14HqUxAWl4AaABAg",
     "UgzzuzVFq0EcNUwDKZ94AaABAg",
-    "UgwTo3bUFFvcvGhb1KF4AaABAg",
-    "UgyBmgS2sogEBLjpSTh4AaABAg",
-    "Ugz4-ylRB1xdd6gDbdB4AaABAg",
-    "UgyoUPVnoh44hUCMhgB4AaABAg",
-    "UgwhF0dQI7tFrjRRfMR4AaABAg",
-    "UgyCqvjVPn2DHn4c0ep4AaABAg",
-    "UgwhR2D6LTgdjM4S38t4AaABAg",
-    "Ugw764OJWumdB_ca--t4AaABAg",
-    "Ugw0mAsgm0iCpE1qAT94AaABAg",
-    "UgxNRH67THMqwTOl5Il4AaABAg",
-    "Ugyru7LQ4vlhwqR2At14AaABAg",
-    "UgxYccmLOJWMKK1UdQR4AaABAg",
-    "Ugy-LqFEKM_YkVu4ffl4AaABAg",
-    "UgxpOHtAocE_BcGKFVh4AaABAg",
-    "UgzoeAaOCmUJL1d1EbN4AaABAg",
-    "UgzSwvGlafRGch4sx6B4AaABAg",
-    "Ugy53uBX720E9nQ6l954AaABAg",
-    "UgwtwlqdMOO8P2qG3bt4AaABAg",
-    "UgwNLIaPmQ_ay1-3Vn94AaABAg",
-    "UgwrThfJEIPiQGYeVeJ4AaABAg",
-    "UgxOFIRzmSSQGg_UckR4AaABAg",
-    "Ugy6btpBweO95PC-59t4AaABAg",
-    "UgzKvx4jTlulY2MzXst4AaABAg",
+    "Ugxb4cD4wwUfcuhagdZ4AaABAg",
     "UgyK6TIDClH-Xmxsae54AaABAg",
-    "UgwRO4V6zfTJmMqmn8J4AaABAg",
-    "Ugzcj9JqHjOSrz69J054AaABAg",
-    "UgwauMmSJFQQZgugDw94AaABAg",
-    "UgwlL_3gJAwpS_xMEHh4AaABAg",
-    "Ugzq8NzF22dRdDiIn7p4AaABAg",
-    "UgyAT3EaT-VWuiJIkJF4AaABAg",
-    "UgwZuWxSXNBpQ_Vkxat4AaABAg",
-    "Ugz5tNh0hrWslaKU1_t4AaABAg",
-    "Ugw-qAIuJZ1Pr0N8LNt4AaABAg",
-    "UgyiZPuoqLORD9oD_Rp4AaABAg",
-    "UgwQXrK-QB7EPXfO3I14AaABAg",
-    "UgxVH9Z09mAFVTEqMvR4AaABAg",
-    "UgyURMAdTNBuUc0HQE54AaABAg",
     "UgzMRQIohHlmJ6U9DJ94AaABAg",
-    "UgzDIKlB-hdzhnYhs-l4AaABAg"
+    "UgzLBCnMK4RJAgv7qBt4AaABAg",
+    "Ugw0uDKrgwyjMdoPyxR4AaABAg",
+    "UgwZuWxSXNBpQ_Vkxat4AaABAg",
+    "Ugz9ZYGiygJ5_DTSYg94AaABAg",
+    "UgxNRH67THMqwTOl5Il4AaABAg",
+    "Ugyp2PpHoA-eBLhlG4l4AaABAg",
+    "UgzzbZTkLZccQ4Fg3UR4AaABAg",
+    "Ugy6btpBweO95PC-59t4AaABAg",
+    "UgxOJCvz7DKSrbqpIvN4AaABAg",
+    "UgzSwvGlafRGch4sx6B4AaABAg",
+    "UgwsPRD08UYg6Aj8gJJ4AaABAg",
+    "UgxymXFIBwFyF7DnAg54AaABAg",
+    "UgzfSIuSXYF_Wv_8kEd4AaABAg",
+    "UgyCqvjVPn2DHn4c0ep4AaABAg",
+    "UgzjoftHMi2YPIWXBKl4AaABAg",
+    "UgwBHd4leDJIPFWZL894AaABAg",
+    "UgwCK6EQOVLBIFT1l4h4AaABAg",
+    "UgznZq6YdNd8MpEmN9Z4AaABAg",
+    "UgwhR2D6LTgdjM4S38t4AaABAg",
+    "UgwRO4V6zfTJmMqmn8J4AaABAg",
+    "Ugx5w0Ne74OXeU260NZ4AaABAg",
+    "UgyUOn3vNVkNrMEcjHl4AaABAg",
+    "UgxAxMt9zmQUiWVNx3t4AaABAg"
    ],
    "h24_history": [
-    788,
-    21,
     89,
     1125,
     1076,
@@ -265,7 +263,9 @@
     922,
     13,
     17,
-    25
+    25,
+    610,
+    14
    ],
    "sub_milestone": 500
   },
@@ -274,23 +274,23 @@
    "video_views": {
     "uyF_iLocjeI": {
      "views": 30,
-     "ema": 0.02
+     "ema": 0.01
     },
     "opFLSexbJH8": {
      "views": 80,
-     "ema": 2.59
+     "ema": 1.81
     },
     "33u0toJBdwk": {
-     "views": 1381,
-     "ema": 0.55
+     "views": 1383,
+     "ema": 0.98
     },
     "tZ4M4QjruuI": {
-     "views": 1337,
-     "ema": 1.31
+     "views": 1338,
+     "ema": 1.22
     },
     "_lpNyP_aePk": {
-     "views": 96,
-     "ema": 1.62
+     "views": 97,
+     "ema": 1.43
     }
    },
    "report_cards": {
@@ -396,35 +396,35 @@
     "UgwpwOOG-0ez8CJwcqp4AaABAg",
     "Ugz5PLaA8zNaMubeXWV4AaABAg",
     "UgwrxjTo5cTg1VBvT4R4AaABAg",
-    "UgzwCWbGTbRbSCAqxR94AaABAg",
-    "Ugz0MQcPQw3rrf1nyjp4AaABAg",
-    "UgyZ86GiNayDJR9-gnF4AaABAg",
-    "UgxmrZLU8lpeFhRKZIF4AaABAg",
-    "UgwyQYxgrPhantUQ70F4AaABAg",
-    "Ugxg8AOPdLZ6oLgRu8l4AaABAg",
-    "Ugx8CMMYmeUyRRSdTaN4AaABAg",
-    "Ugzav84IG3wKtSe7EWp4AaABAg",
-    "UgzmeJ7qayNJMy5twb54AaABAg",
-    "UgwgHlEA6N52mVsMS4t4AaABAg",
-    "UgzGyWJcvZU58HMXkZV4AaABAg",
-    "Ugyg78OH0oiFwdoER3l4AaABAg",
-    "UgxOFcg98bc4RhJojMZ4AaABAg",
     "UgxRYBmOZLpEPqmj6F94AaABAg",
-    "UgwHxA5oJhRSVNiLLAB4AaABAg",
-    "Ugw5SpvMYwelumU6PGB4AaABAg",
     "UgzqLdJ0gPl3qmaJVz94AaABAg",
-    "UgxaaqDJE9ObNvRCLgl4AaABAg",
-    "UgwpwOOG-0ez8CJwcqp4AaABAg",
+    "Ugxg8AOPdLZ6oLgRu8l4AaABAg",
+    "UgwHxA5oJhRSVNiLLAB4AaABAg",
     "UgwrxjTo5cTg1VBvT4R4AaABAg",
-    "Ugyo_-ahyRpaGQzUqwh4AaABAg",
+    "UgxmrZLU8lpeFhRKZIF4AaABAg",
     "UgxleaVNFFEHBWB44AR4AaABAg",
-    "UgwGiuoNcNXoRnKv_E54AaABAg",
-    "Ugz5PLaA8zNaMubeXWV4AaABAg",
+    "Ugz0MQcPQw3rrf1nyjp4AaABAg",
+    "Ugw5SpvMYwelumU6PGB4AaABAg",
     "UgztSs-f04IlX_QtwJB4AaABAg",
     "Ugxthu8i4kCqjWs23754AaABAg",
+    "UgyZ86GiNayDJR9-gnF4AaABAg",
+    "UgzmeJ7qayNJMy5twb54AaABAg",
+    "UgwpwOOG-0ez8CJwcqp4AaABAg",
     "Ugy65Kk98lVs-14axbR4AaABAg",
-    "Ugw73XDqQN9rHfi8I0V4AaABAg",
-    "UgwHrGIEmrklNS6fBrd4AaABAg"
+    "UgwyQYxgrPhantUQ70F4AaABAg",
+    "UgzGyWJcvZU58HMXkZV4AaABAg",
+    "Ugyo_-ahyRpaGQzUqwh4AaABAg",
+    "Ugx8CMMYmeUyRRSdTaN4AaABAg",
+    "UgwgHlEA6N52mVsMS4t4AaABAg",
+    "Ugzav84IG3wKtSe7EWp4AaABAg",
+    "Ugyg78OH0oiFwdoER3l4AaABAg",
+    "Ugz5PLaA8zNaMubeXWV4AaABAg",
+    "UgzwCWbGTbRbSCAqxR94AaABAg",
+    "UgwGiuoNcNXoRnKv_E54AaABAg",
+    "UgwHrGIEmrklNS6fBrd4AaABAg",
+    "UgxaaqDJE9ObNvRCLgl4AaABAg",
+    "UgxOFcg98bc4RhJojMZ4AaABAg",
+    "Ugw73XDqQN9rHfi8I0V4AaABAg"
    ],
    "h24_history": [
     48,
@@ -453,24 +453,24 @@
    "subs": 30,
    "video_views": {
     "lgYIEd-nQww": {
-     "views": 2672,
-     "ema": 1.53
+     "views": 2673,
+     "ema": 1.37
     },
     "Vt2WK7Y2zeM": {
-     "views": 2035,
-     "ema": 2.42
+     "views": 2036,
+     "ema": 1.99
     },
     "9qdGoJffHPc": {
-     "views": 380,
-     "ema": 3.38
+     "views": 384,
+     "ema": 3.57
     },
     "-MkCBYEeNkA": {
      "views": 2196,
-     "ema": 2.49
+     "ema": 1.74
     },
     "LkBoW14H1uk": {
      "views": 709,
-     "ema": 0.84
+     "ema": 0.59
     }
    },
    "report_cards": {
@@ -528,25 +528,25 @@
     "UgwEfQWbW0L3mSVJm1B4AaABAg",
     "UgyxTaTs_sQyyPvQqAl4AaABAg",
     "UgzU2qT8TkBI3wq--CF4AaABAg",
+    "UgwCqd2UDzTx2of7-gl4AaABAg",
+    "UgxknorI_aO7ruUAZCd4AaABAg",
+    "UgzU2qT8TkBI3wq--CF4AaABAg",
+    "UgyO4-4mtW1zRJ3gIWR4AaABAg",
+    "UgwEfQWbW0L3mSVJm1B4AaABAg",
+    "UgyxTaTs_sQyyPvQqAl4AaABAg",
+    "UgwmfNaTHpAIM40F8zt4AaABAg",
+    "Ugz5ytoEm3qxO3_YO-Z4AaABAg",
+    "UgwdzUIg5om0KLDnU9V4AaABAg",
+    "UgyOxbk6vbqTgpXNhfp4AaABAg",
+    "UgxwvqNH8dmG2TcoItp4AaABAg",
+    "UgyZzQZMX0xRDst6WKN4AaABAg",
+    "UgwMhO1ZFmjsYleHSkB4AaABAg",
+    "Ugzjde4gx2Y9KWXvZbN4AaABAg",
     "Ugw6M6NB_9_wUlHPcHN4AaABAg",
     "UgxqTvihIzyyOt_aCFR4AaABAg",
-    "Ugz5ytoEm3qxO3_YO-Z4AaABAg",
     "Ugy7NApeK1xl_w8Lcm94AaABAg",
-    "UgzU2qT8TkBI3wq--CF4AaABAg",
-    "UgxknorI_aO7ruUAZCd4AaABAg",
-    "UgyI2a49ax_t9UFXBA54AaABAg",
     "UgzLZeJoRFsfQOV9ORh4AaABAg",
-    "UgwmfNaTHpAIM40F8zt4AaABAg",
-    "UgyOxbk6vbqTgpXNhfp4AaABAg",
-    "UgyZzQZMX0xRDst6WKN4AaABAg",
-    "UgwdzUIg5om0KLDnU9V4AaABAg",
-    "UgwCqd2UDzTx2of7-gl4AaABAg",
-    "Ugzjde4gx2Y9KWXvZbN4AaABAg",
-    "UgwEfQWbW0L3mSVJm1B4AaABAg",
-    "UgwMhO1ZFmjsYleHSkB4AaABAg",
-    "UgyxTaTs_sQyyPvQqAl4AaABAg",
-    "UgxwvqNH8dmG2TcoItp4AaABAg",
-    "UgyO4-4mtW1zRJ3gIWR4AaABAg"
+    "UgyI2a49ax_t9UFXBA54AaABAg"
    ],
    "h24_history": [
     2156,
@@ -569,7 +569,7 @@
     },
     "PISmeOj4tvI": {
      "views": 123,
-     "ema": 0.37
+     "ema": 0.26
     },
     "Bu94QZXfwmo": {
      "views": 74,
@@ -679,10 +679,10 @@
     "Ugw2ZgWCmkcIGQEgCvJ4AaABAg",
     "UgzqacpiPelGX12ZxCl4AaABAg",
     "Ugxlw1d-NJrdEiurA9h4AaABAg",
-    "Ugxlw1d-NJrdEiurA9h4AaABAg",
-    "Ugw2ZgWCmkcIGQEgCvJ4AaABAg",
     "UgxBYK-lbl3rZUnfzCZ4AaABAg",
-    "UgzqacpiPelGX12ZxCl4AaABAg"
+    "UgzqacpiPelGX12ZxCl4AaABAg",
+    "Ugw2ZgWCmkcIGQEgCvJ4AaABAg",
+    "Ugxlw1d-NJrdEiurA9h4AaABAg"
    ],
    "h24_history": [
     104,
@@ -709,5 +709,5 @@
   }
  },
  "seeded": true,
- "updated_at": "2026-11-29T06:51:05.291515+09:00"
+ "updated_at": "2026-11-29T12:53:16.244515+09:00"
 }
